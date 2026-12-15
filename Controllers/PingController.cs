@@ -15,6 +15,6 @@ public class PingController : ControllerBase
     [HttpPost("echo")]
     public IActionResult Echo([FromBody] string message)
     {
-        return Ok(message);
+        return Ok(message); //Test comment
     }
 }
